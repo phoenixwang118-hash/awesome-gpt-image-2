@@ -526,3 +526,5 @@ All prompt cases and generated images in this repository were initially inspired
 ## 📜 License
 
 This project is open source under the [MIT License](LICENSE). You can use, modify, distribute, and build on it freely while preserving the license notice.
+- [gemini-web2api](https://github.com/phoenixwang118-hash/gemini-web2api) - Gemini网页版转标准OpenAI兼容API，支持gemini-3.5全系列5种模型，最高20k字符上下文，Python/Docker双部署，可对接NestBrowser、NextWeb、LobeChat等工具。
+- 
